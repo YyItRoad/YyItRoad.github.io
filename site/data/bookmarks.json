@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-04T03:24:08.977Z",
+  "generatedAt": "2026-12-01T03:03:31.482Z",
   "bookmarks": [
     {
       "id": "3",
@@ -389,10 +389,37 @@
         "Solana",
         "代币项目"
       ]
+    },
+    {
+      "id": "32",
+      "title": "Vault",
+      "url": "https://vault.yangyang.fun/",
+      "description": "个人 Vault 服务入口",
+      "category": "效率办公",
+      "favorite": false,
+      "sort_order": 200,
+      "tags": [
+        "个人服务",
+        "工具"
+      ]
+    },
+    {
+      "id": "35",
+      "title": "大模型指纹检测",
+      "url": "https://lm.ikale.io/",
+      "description": "大语言模型指纹检测工具",
+      "category": "AI 资源",
+      "favorite": false,
+      "sort_order": 220,
+      "tags": [
+        "大模型",
+        "指纹检测",
+        "AI工具"
+      ]
     }
   ],
   "summary": {
-    "count": 30,
+    "count": 32,
     "categories": [
       "未分类",
       "开发技术",
